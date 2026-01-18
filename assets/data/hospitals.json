@@ -1,0 +1,338 @@
+[
+  {
+    "name": "Acıbadem Altunizade Hastanesi",
+    "city": "İstanbul"
+  },
+  {
+    "name": "Ankara Şehir Hastanesi",
+    "city": "Ankara"
+  },
+  {
+    "name": "Dokuz Eylül Üniversitesi Hastanesi",
+    "city": "İzmir"
+  },
+  {
+    "name": "Çam ve Sakura Şehir Hastanesi",
+    "city": "İstanbul"
+  },
+  {
+    "name": "Gazi Üniversitesi Tıp Fakültesi Hastanesi",
+    "city": "Ankara"
+  },
+  {
+    "name": "Ege Üniversitesi Tıp Fakültesi Hastanesi",
+    "city": "İzmir"
+  },
+  {
+    "name": "Marmara Üniversitesi Pendik Eğitim ve Araştırma Hastanesi",
+    "city": "İstanbul"
+  },
+  {
+    "name": "Samsun Eğitim ve Araştırma Hastanesi",
+    "city": "Samsun"
+  },
+  {
+    "name": "Adana Şehir Eğitim ve Araştırma Hastanesi",
+    "city": "Adana"
+  },
+  {
+    "name": "Antalya Eğitim ve Araştırma Hastanesi",
+    "city": "Antalya"
+  },
+  {
+    "name": "Diyarbakır Gazi Yaşargil Eğitim ve Araştırma Hastanesi",
+    "city": "Diyarbakır"
+  },
+  {
+    "name": "Erzurum Şehir Hastanesi",
+    "city": "Erzurum"
+  },
+  {
+    "name": "Kayseri Şehir Hastanesi",
+    "city": "Kayseri"
+  },
+  {
+    "name": "Kocaeli Devlet Hastanesi",
+    "city": "Kocaeli"
+  },
+  {
+    "name": "Konya Şehir Hastanesi",
+    "city": "Konya"
+  },
+  {
+    "name": "Mersin Şehir Hastanesi",
+    "city": "Mersin"
+  },
+  {
+    "name": "Tekirdağ Şehir Hastanesi",
+    "city": "Tekirdağ"
+  },
+  {
+    "name": "Trabzon Kanuni Eğitim ve Araştırma Hastanesi",
+    "city": "Trabzon"
+  },
+  {
+    "name": "Şanlıurfa Eğitim ve Araştırma Hastanesi",
+    "city": "Şanlıurfa"
+  },
+  {
+    "name": "Gaziantep Üniversitesi Şahinbey Araştırma ve Uygulama Hastanesi",
+    "city": "Gaziantep"
+  },
+  {
+    "name": "Bursa Şehir Hastanesi",
+    "city": "Bursa"
+  },
+  {
+    "name": "Eskişehir Şehir Hastanesi",
+    "city": "Eskişehir"
+  },
+  {
+    "name": "Malatya Eğitim ve Araştırma Hastanesi",
+    "city": "Malatya"
+  },
+  {
+    "name": "Sivas Cumhuriyet Üniversitesi Hastanesi",
+    "city": "Sivas"
+  },
+  {
+    "name": "Denizli Devlet Hastanesi",
+    "city": "Denizli"
+  },
+  {
+    "name": "Sakarya Eğitim ve Araştırma Hastanesi",
+    "city": "Sakarya"
+  },
+  {
+    "name": "Muğla Eğitim ve Araştırma Hastanesi",
+    "city": "Muğla"
+  },
+  {
+    "name": "Van Eğitim ve Araştırma Hastanesi",
+    "city": "Van"
+  },
+  {
+    "name": "Balıkesir Devlet Hastanesi",
+    "city": "Balıkesir"
+  },
+  {
+    "name": "Aydın Devlet Hastanesi",
+    "city": "Aydın"
+  },
+  {
+    "name": "Çanakkale Onsekiz Mart Üniversitesi Hastanesi",
+    "city": "Çanakkale"
+  },
+  {
+    "name": "Afyonkarahisar Sağlık Bilimleri Üniversitesi Hastanesi",
+    "city": "Afyonkarahisar"
+  },
+  {
+    "name": "Rize Devlet Hastanesi",
+    "city": "Rize"
+  },
+  {
+    "name": "Ordu Üniversitesi Eğitim ve Araştırma Hastanesi",
+    "city": "Ordu"
+  },
+  {
+    "name": "Tokat Devlet Hastanesi",
+    "city": "Tokat"
+  },
+  {
+    "name": "Zonguldak Atatürk Devlet Hastanesi",
+    "city": "Zonguldak"
+  },
+  {
+    "name": "Hatay Eğitim ve Araştırma Hastanesi",
+    "city": "Hatay"
+  },
+  {
+    "name": "Isparta Şehir Hastanesi",
+    "city": "Isparta"
+  },
+  {
+    "name": "Kahramanmaraş Sütçü İmam Üniversitesi Hastanesi",
+    "city": "Kahramanmaraş"
+  },
+  {
+    "name": "Yozgat Şehir Hastanesi",
+    "city": "Yozgat"
+  },
+  {
+    "name": "Aksaray Eğitim ve Araştırma Hastanesi",
+    "city": "Aksaray"
+  },
+  {
+    "name": "Amasya Üniversitesi Sabuncuoğlu Şerefeddin Eğitim ve Araştırma Hastanesi",
+    "city": "Amasya"
+  },
+  {
+    "name": "Artvin Devlet Hastanesi",
+    "city": "Artvin"
+  },
+  {
+    "name": "Bilecik Eğitim ve Araştırma Hastanesi",
+    "city": "Bilecik"
+  },
+  {
+    "name": "Bingöl Devlet Hastanesi",
+    "city": "Bingöl"
+  },
+  {
+    "name": "Bitlis Devlet Hastanesi",
+    "city": "Bitlis"
+  },
+  {
+    "name": "Bolu İzzet Baysal Eğitim ve Araştırma Hastanesi",
+    "city": "Bolu"
+  },
+  {
+    "name": "Burudur Devlet Hastanesi",
+    "city": "Burdur"
+  },
+  {
+    "name": "Çankırı Devlet Hastanesi",
+    "city": "Çankırı"
+  },
+  {
+    "name": "Giresun Eğitim ve Araştırma Hastanesi",
+    "city": "Giresun"
+  },
+  {
+    "name": "Gümüşhane Devlet Hastanesi",
+    "city": "Gümüşhane"
+  },
+  {
+    "name": "Hakkari Devlet Hastanesi",
+    "city": "Hakkari"
+  },
+  {
+    "name": "Karabük Üniversitesi Eğitim ve Araştırma Hastanesi",
+    "city": "Karabük"
+  },
+  {
+    "name": "Karaman Devlet Hastanesi",
+    "city": "Karaman"
+  },
+  {
+    "name": "Kars Harakani Devlet Hastanesi",
+    "city": "Kars"
+  },
+  {
+    "name": "Kastamonu Eğitim ve Araştırma Hastanesi",
+    "city": "Kastamonu"
+  },
+  {
+    "name": "Kırıkkale Üniversitesi Tıp Fakültesi Hastanesi",
+    "city": "Kırıkkale"
+  },
+  {
+    "name": "Kırklareli Devlet Hastanesi",
+    "city": "Kırklareli"
+  },
+  {
+    "name": "Kırşehir Eğitim ve Araştırma Hastanesi",
+    "city": "Kırşehir"
+  },
+  {
+    "name": "Kilis Devlet Hastanesi",
+    "city": "Kilis"
+  },
+  {
+    "name": "Kütahya Sağlık Bilimleri Üniversitesi Evliya Çelebi Eğitim ve Araştırma Hastanesi",
+    "city": "Kütahya"
+  },
+  {
+    "name": "Nevşehir Devlet Hastanesi",
+    "city": "Nevşehir"
+  },
+  {
+    "name": "Niğde Ömer Halisdemir Üniversitesi Eğitim ve Araştırma Hastanesi",
+    "city": "Niğde"
+  },
+  {
+    "name": "Osmaniye Devlet Hastanesi",
+    "city": "Osmaniye"
+  },
+  {
+    "name": "Siirt Eğitim ve Araştırma Hastanesi",
+    "city": "Siirt"
+  },
+  {
+    "name": "Sinop Atatürk Devlet Hastanesi",
+    "city": "Sinop"
+  },
+  {
+    "name": "Şırnak Devlet Hastanesi",
+    "city": "Şırnak"
+  },
+  {
+    "name": "Tunceli Devlet Hastanesi",
+    "city": "Tunceli"
+  },
+  {
+    "name": "Uşak Eğitim ve Araştırma Hastanesi",
+    "city": "Uşak"
+  },
+  {
+    "name": "Ardahan Devlet Hastanesi",
+    "city": "Ardahan"
+  },
+  {
+    "name": "Batman Bölge Devlet Hastanesi",
+    "city": "Batman"
+  },
+  {
+    "name": "Bartın Devlet Hastanesi",
+    "city": "Bartın"
+  },
+  {
+    "name": "Iğdır Devlet Hastanesi",
+    "city": "Iğdır"
+  },
+  {
+    "name": "Yalova Devlet Hastanesi",
+    "city": "Yalova"
+  },
+  {
+    "name": "Karabük Üniversitesi Eğitim ve Araştırma Hastanesi",
+    "city": "Karabük"
+  },
+  {
+    "name": "Kırıkkale Yüksek İhtisas Hastanesi",
+    "city": "Kırıkkale"
+  },
+  {
+    "name": "Düzce Üniversitesi Araştırma ve Uygulama Hastanesi",
+    "city": "Düzce"
+  },
+  {
+    "name": "Bayburt Devlet Hastanesi",
+    "city": "Bayburt"
+  },
+  {
+    "name": "Elazığ Fırat Üniversitesi Hastanesi",
+    "city": "Elazığ"
+  },
+  {
+    "name": "Erzincan Binali Yıldırım Üniversitesi Mengücek Gazi Eğitim ve Araştırma Hastanesi",
+    "city": "Erzincan"
+  },
+  {
+    "name": "Çorum Hitit Üniversitesi Erol Olçok Eğitim ve Araştırma Hastanesi",
+    "city": "Çorum"
+  },
+  {
+    "name": "Mardin Devlet Hastanesi",
+    "city": "Mardin"
+  },
+  {
+    "name": "Muş Devlet Hastanesi",
+    "city": "Muş"
+  },
+  {
+    "name": "Adıyaman Eğitim ve Araştırma Hastanesi",
+    "city": "Adıyaman"
+  }
+]

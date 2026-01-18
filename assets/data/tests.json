@@ -1,0 +1,17 @@
+[
+  {
+    "name": "MRI"
+  },
+  {
+    "name": "Blood Test"
+  },
+  {
+    "name": "X-Ray"
+  },
+  {
+    "name": "Ultrasound"
+  },
+  {
+    "name": "Urine Test"
+  }
+]

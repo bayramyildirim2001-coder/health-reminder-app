@@ -1,4 +1,4 @@
-# healtapp
+# health-reminder-app
 
 A new Flutter project.
 
